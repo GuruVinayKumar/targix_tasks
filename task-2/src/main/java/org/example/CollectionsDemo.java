@@ -18,11 +18,11 @@ public class CollectionsDemo {
         Set<Student> students = new HashSet<>();
         students.add(new Student(1, "Alice"));
         students.add(new Student(2, "Bob"));
-        students.add(new Student(3, "Charlie"));
-        students.add(new Student(1, "Alice")); // duplicate ignored
 
-        students.remove(new Student(3, "Charlie"));
+        students.add(new Student(1, "Alice"));
+
         return students;
+
     }
 
     public static Map<Integer, Student> manageStudentMap() {

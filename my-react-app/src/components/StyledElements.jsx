@@ -29,6 +29,7 @@ export const GlassCard = styled.div`
   box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
   width: 400px;
   text-align: center;
+  color: ${props => (props.mode === 'light' ? '#1e293b' : '#f8fafc')};
 
   /* Dynamic Border Logic */
   ${props => props.warning > 80 && css`
